@@ -1,4 +1,6 @@
-## Hi there 👋
+### gsnprofile — Stylized Worldbuilding
+
+Building a pipeline from stylized LoRAs to a full world-design studio.
 
 <!--
 **gsnprofile/gsnprofile** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
